@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Henslin — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="tabbar">
+  <div class="tabbar-inner">
+    <a class="tab active" href="#about">about.md</a>
+    <a class="tab" href="#skills">skills.json</a>
+    <a class="tab" href="#education">education.log</a>
+    <a class="tab" href="#certs">certs.yaml</a>
+    <a class="tab" href="#contact">contact.sh<span class="dot">●</span></a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <div class="terminal">
+      <div class="terminal-head">
+        <span class="r"></span><span class="y"></span><span class="g"></span>
+        <span class="title">henslin@portfolio: ~</span>
+      </div>
+      <div class="terminal-body">
+        <div class="ln"><span class="prompt">visitor@web</span>:<span class="cmd">~$</span> whoami</div>
+        <div class="ln" style="margin:6px 0 14px 0;">
+          <span class="out-key">role</span>: <span class="out-str">"B.E. Second Year Student"</span><br>
+          <span class="out-key">focus</span>: <span class="out-str">"Software Development"</span><br>
+          <span class="out-key">status</span>: <span class="out-str">"Open to internships"</span>
+        </div>
+        <div class="ln"><span class="prompt">visitor@web</span>:<span class="cmd">~$</span> <span class="caret"></span></div>
+      </div>
+    </div>
+
+    <h1 class="hero-name">Hi, I'm <span class="glow">Henslin</span>.</h1>
+    <p class="hero-role">A second-year Bachelor of Engineering student who likes turning problems into working code — building with Java, C and Python, and always compiling a new skill in the background.</p>
+
+    <div class="hero-tags">
+      <span class="chip">Java</span>
+      <span class="chip">C</span>
+      <span class="chip">Python</span>
+      <span class="chip">IoT</span>
+      <span class="chip">Coimbatore, TN</span>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="mailto:henzlin07@gmail.com">Get in touch</a>
+      <a class="btn btn-ghost" href="#skills">View skills →</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section id="about">
+    <div class="section-head">
+      <span class="comment">//</span>
+      <span class="section-title"><span class="fn">about</span><span class="paren">()</span></span>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a <span class="hl">second-year Bachelor of Engineering student</span> with a strong academic record and a genuine interest in programming and software development. I enjoy working across <span class="hl">Java, C, and Python</span>, and I'm consistently trying to pick up new technologies rather than sticking to what I already know.</p>
+        <p>Right now, I'm looking for an <span class="hl">internship</span> where I can get hands-on experience and contribute to real projects — not just observe from the sidelines.</p>
+      </div>
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-num">8.90</div>
+          <div class="stat-label">CGPA / 10.00</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2029</div>
+          <div class="stat-label">Expected Graduation</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">02</div>
+          <div class="stat-label">Languages Known</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head">
+      <span class="comment">//</span>
+      <span class="section-title"><span class="fn">skills</span><span class="paren">()</span></span>
+    </div>
+
+    <div class="skill-block">
+      <div class="skill-label">Programming Languages</div>
+      <div class="skill-line">
+        <span class="kw">import</span> <span class="mod">Java</span><span style="color:var(--text-faint);">,</span> <span class="mod">C</span><span style="color:var(--text-faint);">,</span> <span class="mod">Python</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <div class="skill-label">Core Skills</div>
+      <div class="pill-row">
+        <span class="pill">Programming Fundamentals</span>
+        <span class="pill">Problem Solving</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <div class="skill-label">Tools</div>
+      <div class="pill-row">
+        <span class="pill">VS Code</span>
+        <span class="pill">Eclipse</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <div class="skill-label">Soft Skills</div>
+      <div class="pill-row">
+        <span class="pill">Communication</span>
+        <span class="pill">Teamwork</span>
+        <span class="pill">Problem Solving</span>
+        <span class="pill">Quick Learner</span>
+        <span class="pill">Time Management</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head">
+      <span class="comment">//</span>
+      <span class="section-title"><span class="fn">education</span><span class="paren">()</span></span>
+    </div>
+    <div class="timeline">
+      <div class="tl-item current">
+        <div class="tl-school">Nehru Institute of Engineering and Technology</div>
+        <div class="tl-meta">Bachelor of Engineering (B.E.) — Second Year · Expected Graduation 2029</div>
+        <span class="tl-score">CGPA 8.90 / 10.00</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-school">Evans Matriculation Higher Secondary School</div>
+        <div class="tl-meta">Higher Secondary (12th)</div>
+        <span class="tl-score">88.3%</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-school">Evans Matriculation Higher Secondary School</div>
+        <div class="tl-meta">Secondary (10th)</div>
+        <span class="tl-score">89.8%</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <div class="section-head">
+      <span class="comment">//</span>
+      <span class="section-title"><span class="fn">certifications</span><span class="paren">_&amp;_more()</span></span>
+    </div>
+    <div class="split">
+      <div class="card">
+        <div class="card-title">Certifications</div>
+        <div class="cert-item"><span class="badge">✓</span><span>NPTEL — Internet of Things (IoT)</span></div>
+
+        <div class="card-title" style="margin-top:22px;">Hobbies</div>
+        <div class="hobby-row">
+          <span class="hobby-chip">⚽ Playing Football</span>
+          <span class="hobby-chip">💡 Learning New Technologies</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Languages Known</div>
+        <div class="lang-item">
+          <span>English</span>
+          <span class="lang-bar"><i style="width:95%;"></i></span>
+        </div>
+        <div class="lang-item">
+          <span>Tamil</span>
+          <span class="lang-bar"><i style="width:100%;"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-head">
+      <span class="comment">//</span>
+      <span class="section-title"><span class="fn">contact</span><span class="paren">()</span></span>
+    </div>
+    <div class="contact-card">
+      <div class="contact-title">Let's build something together.</div>
+      <p class="contact-sub">I'm currently looking for internship opportunities — feel free to reach out for roles, collaborations, or just to talk tech.</p>
+      <div class="contact-list">
+        <a class="contact-row" href="mailto:henzlin07@gmail.com"><span class="ico">✉</span> henzlin07@gmail.com</a>
+        <a class="contact-row" href="tel:+919442851808"><span class="ico">☎</span> +91 94428 51808</a>
+        <div class="contact-row" style="cursor:default;"><span class="ico">📍</span> Coimbatore, Tamil Nadu</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Henslin. Built line by line.</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const sections = document.querySelectorAll('main section[id]');
+  const setActive = (id) => {
+    tabs.forEach(t => t.classList.toggle('active', t.getAttribute('href') === '#' + id));
+  };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) setActive(entry.target.id);
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
